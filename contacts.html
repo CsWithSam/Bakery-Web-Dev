@@ -8,20 +8,44 @@
     </head>
     <body>
         <h1>Need to get ahold of Us?</h1>
-        <h2>
+        <nav>
+            <h2>
+                <a href="about.html"> About Us</a>
+                <a href="products.html"> Check out our Products</a>
+                <a href="index.html"> Go back to Homepage</a>
+            </h2>      
+        </nav>
+        <h3>
         <fieldset>
         <legend>Inquiry</legend>
         <form action="/requests" method="post">
+        Your name:
+        <br>
+        <input type="text" name="name" required>
+        <br>
         Email to contact you back at:
         <br>
         <input type="email" name="email" required>
         <br>
-        What would you like us to know about?
+        Pick Up Date (mm/dd/yy, can leave blank if not relevant)
         <br>
-        <input type="request" name="request" required>
+        <input type="date" name="PickupDate">
+        <br>
+        Type of Request:
+        <br>
+        <select name="requesttype" id="requesttype">
+            <option value="General Question"> General Question</option>
+            <option value="Pre-Order"> Pre-Order</option>
+        </select>
+        <br>
+        Item details and additional info (I.e allergies) or question (depending on type of request)
+        <br>
+        <input type="text" name="Misc" required>
         <button type="submit">Submit</button>
         </form>
         </fieldset>
-        </h2>
+        </h3>
+        <h3>Don't want to fill in the form but still want us to know something?</h3>
+        <h4>Drop by at our location in person at  123 Main Street Denver, CO 80216 anytime between Monday-Friday: 8am-3pm or Saturday-Sunday: 12pm-8pm and ask for Laura. </h4>
     </body>
 </html>
