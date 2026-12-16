@@ -54,10 +54,17 @@ video{
     height: auto;
 }
 
-nav{max-width: 100%;
-a{
-    margin-right: 20px;;
-}}
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+@media (min-width: 1000px) {
+    .container{
+        flex-direction: row;
+    }
+}
 
 footer{
     color: #2F2A26;
